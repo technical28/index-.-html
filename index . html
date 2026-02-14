@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Technique Zimbabwe | Chemical Manufacturing Company</title>
+
+<style>
+/* Reset some defaults */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #003366;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+}
+
+/* Navigation */
+nav {
+    background-color: #00509e;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 10px 20px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffcc00;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('https://images.unsplash.com/photo-1581090700227-1e8d9f3b21d6?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.hero button {
+    background-color: #ffcc00;
+    color: #003366;
+    padding: 12px 30px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.hero button:hover {
+    background-color: #e6b800;
+}
+
+/* Sections */
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #003366;
+}
+
+/* Products Grid */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 20px 0;
+}
+
+.product-card {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 25px 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    background-color: #f9f9f9;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.product-card h3 {
+    color: #00509e;
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    font-size: 0.95rem;
+}
+
+/* Footer */
+footer {
+    background-color: #003366;
+    color: white;
+    text-align: center;
+    padding: 25px 20px;
+    font-size: 0.95rem;
+}
+
+/* Contact Info Styling */
+#contact p {
+    margin-bottom: 8px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    header p {
+        font-size: 1rem;
+    }
+    .hero h2 {
+        font-size: 1.5rem;
+    }
+    .hero p {
+        font-size: 0.95rem;
+    }
+    .hero button {
+        padding: 10px 25px;
+        font-size: 0.95rem;
+    }
+    nav a {
+        margin: 8px 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Technique Zimbabwe</h1>
+    <p>Quality Chemical Manufacturing Solutions</p>
+</header>
+
+<nav>
+    <a href="#about">About Us</a>
+    <a href="#products">Products</a>
+    <a href="#quality">Quality</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Trusted Manufacturers of Cleaning & Hygiene Products</h2>
+    <p>Delivering Excellence Across Zimbabwe</p>
+    <button>Request a Quote</button>
+</section>
+
+<section id="about" class="section">
+    <h2>About Technique Zimbabwe</h2>
+    <p>
+        Technique Zimbabwe is a leading chemical manufacturing company specializing in 
+        household and industrial cleaning products. We are committed to producing high-quality, 
+        affordable, and environmentally responsible products.
+    </p>
+</section>
+
+<section id="products" class="section">
+    <h2>Our Products</h2>
+    <div class="products">
+        <div class="product-card">
+            <h3>Liquid Detergent</h3>
+            <p>High-performance cleaning for fabrics.</p>
+        </div>
+        <div class="product-card">
+            <h3>Bar Soaps</h3>
+            <p>Gentle and effective hygiene solutions.</p>
+        </div>
+        <div class="product-card">
+            <h3>Powder Washing Soap</h3>
+            <p>Powerful stain removal formula.</p>
+        </div>
+        <div class="product-card">
+            <h3>Insecticides</h3>
+            <p>Effective pest control solutions.</p>
+        </div>
+        <div class="product-card">
+            <h3>Window Cleaners</h3>
+            <p>Streak-free shine technology.</p>
+        </div>
+        <div class="product-card">
+            <h3>Air Fresheners</h3>
+            <p>Long-lasting fragrance solutions.</p>
+        </div>
+        <div class="product-card">
+            <h3>Toothpaste</h3>
+            <p>Advanced oral care protection.</p>
+        </div>
+        <div class="product-card">
+            <h3>Mouthwash</h3>
+            <p>Fresh breath and antibacterial protection.</p>
+        </div>
+    </div>
+</section>
+
+<section id="quality" class="section">
+    <h2>Our Commitment to Quality</h2>
+    <p>
+        We follow strict manufacturing standards to ensure safety, consistency, 
+        and excellence in every product we produce.
+    </p>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Email: info@techniquezim.co.zw</p>
+    <p>Phone: +263 7XX XXX XXX</p>
+    <p>Location: Harare, Zimbabwe</p>
+</section>
+
+<footer>
+    <p>© 2026 Technique Zimbabwe. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
